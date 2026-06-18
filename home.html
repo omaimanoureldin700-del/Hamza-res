@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم المذاق الأصيل</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Tahoma, sans-serif;
+        }
+
+        body{
+            background:#f8f8f8;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            padding:20px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+        }
+
+        .hero{
+            height:90vh;
+            background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')
+            center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.6);
+            padding:40px;
+            border-radius:10px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            background:#ff6600;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .section{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .section h2{
+            margin-bottom:30px;
+            color:#333;
+        }
+
+        .cards{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 2px 10px rgba(0,0,0,.1);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+        }
+
+        .card p{
+            padding:0 15px 20px;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>🍽 مطعم المذاق الأصيل</h2>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">المنيو</a>
+        <a href="#">العروض</a>
+        <a href="signup.html">تسجيل دخول</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>أهلاً بكم في مطعم المذاق الأصيل</h1>
+        <p>أفضل الأطباق الطازجة بأعلى جودة</p>
+        <a href="#" class="btn">اطلب الآن</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>أشهر الأطباق</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+            <h3>برجر مشوي</h3>
+            <p>برجر لحم طازج مع إضافات مميزة.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+            <h3>بيتزا إيطالية</h3>
+            <p>بيتزا طازجة بالجبن والمكونات الأصلية.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9">
+            <h3>باستا ألفريدو</h3>
+            <p>باستا بصوص كريمي غني ومذاق رائع.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>لماذا تختارنا؟</h2>
+    <p>
+        ✔ مكونات طازجة يومياً <br><br>
+        ✔ خدمة سريعة <br><br>
+        ✔ طهاة محترفون <br><br>
+        ✔ أسعار مناسبة
+    </p>
+</section>
+
+<footer>
+    © 2026 مطعم المذاق الأصيل - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
